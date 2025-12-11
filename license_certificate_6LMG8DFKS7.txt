@@ -1,0 +1,25 @@
+LICENSE CERTIFICATE: Envato Elements Item
+=================================================
+This license certificate documents a license to use the item listed below
+on a non-exclusive, commercial, worldwide and revokable basis, for
+one Single Use for this Registered Project.
+
+Item Title:                      Motorx - Car Dealer & Listing React NextJS Templat
+Item URL:                        https://elements.envato.com/motorx-car-dealer-listing-react-nextjs-templat-RPGZ3QW
+Item ID:                         RPGZ3QW
+Author Username:                 themesflat
+Licensee:                        PRIO ADI SAPUTRO
+Registered Project Name:         envato
+License Date:                    September 9th, 2024
+Item License Code:               6LMG8DFKS7
+
+The license you hold for this item is only valid if you complete your End
+Product while your subscription is active. Then the license continues
+for the life of the End Product (even if your subscription ends).
+
+For any queries related to this document or license please contact
+Envato Support via https://help.elements.envato.com/hc/en-us/requests/new
+
+Envato Elements Pty Ltd (ABN 87 613 824 258)
+PO Box 16122, Collins St West, VIC 8007, Australia
+==== THIS IS NOT A TAX RECEIPT OR INVOICE ====
